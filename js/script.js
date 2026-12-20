@@ -119,42 +119,50 @@ function openModalAnimated(idx, mode = 'gallery') {
             document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
         }
 
-        // ============ FORM SUBMIT ============
+        
 
-        const contactForm = document.getElementById('contact-form');
+// ============ FORM SUBMIT (Web3Forms) ============
+const form = document.getElementById('form');
 
-        if (contactForm) {
-            contactForm.addEventListener('submit', async (e) => {
-                e.preventDefault();
+if (form) {
+    const submitBtn = document.getElementById('submitBtn');
+    const statusMessage = document.getElementById('statusMessage');
 
-                const name = document.getElementById('name').value;
-                const email = document.getElementById('email').value;
-                const subject = document.getElementById('subject').value;
-                const message = document.getElementById('message').value;
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
 
-                try {
-                    const response = await fetch('https://artmac-backend.onrender.com/api/contact', {
-                        method: 'POST',
-                        headers: {
-                            'Content-Type': 'application/json'
-                        },
-                        body: JSON.stringify({ name, email, subject, message })
-                    });
+        const formData = new FormData(form);
+        formData.append('access_key', '175b318e-0bce-4c20-b9e8-0efeb74c3262');
 
-                    const result = await response.json();
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = 'Sending...';
+        submitBtn.disabled = true;
+        statusMessage.textContent = '';
 
-                    if (result.success) {
-                        alert('Naisend na bro! Matatanggap mo na sa email mo. 🎉');
-                        contactForm.reset();
-                    } else {
-                        alert('Nagka-error sa pag-send: ' + (result.error || 'Failed'));
-                    }
-                } catch (error) {
-                    console.error('Error:', error);
-                    alert('Hindi makakonekta sa backend server.');
-                }
+        try {
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: formData
             });
+
+            const data = await response.json();
+
+            if (data.success) {
+                statusMessage.textContent = '✅ Success! Your message has been sent.';
+                form.reset();
+            } else {
+                statusMessage.textContent = '❌ Error: ' + (data.message || 'Failed to send');
+                console.error('Web3Forms error:', data);
+            }
+        } catch (error) {
+            console.error('Error:', error);
+            statusMessage.textContent = '❌ Something went wrong. Please try again.';
+        } finally {
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
         }
+    });
+}
 
         // ============ DOWNLOAD CV ============
         function downloadCV() {
