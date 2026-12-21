@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clifford - Professional Web Developer & Designer</title>
+    <title>Clifford | Web Developer & Artist</title>
+    <meta name="description" content="Portfolio of Clifford from Surigao del Norte, Philippines: websites, web apps and ballpen art.">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     
 </head>
 <body>
@@ -31,7 +31,7 @@
             <div class="typing-container">
                 <div class="typing-text" id="typingText">Web Developer</div>
             </div>
-            <p>Professional web development and design services. I create beautiful, responsive websites and stunning digital designs that help your business succeed online.</p>
+            <p>Hi, I'm Clifford from Surigao del Norte. I build simple websites and web apps that work well on phones, and I draw with ballpen on the side. I like making things that are easy to use and nice to look at.</p>
             <div class="buttons">
                 <button class="btn" onclick="downloadCV()">📥 Download CV</button>
                 <button class="btn" onclick="scrollToSection('contact')">📧 Contact Me</button>
@@ -40,7 +40,7 @@
 
         <div class="hero-avatar">
             <div class="avatar-circle">
-                <img src="image/mac.jpg" alt="Clifford Profile" onerror="this.parentElement.innerHTML='<i class=\'fas fa-user\' style=\'font-size:120px;color:rgba(255,255,255,0.4)\'></i>'; this.parentElement.style.display='flex'; this.parentElement.style.alignItems='center'; this.parentElement.style.justifyContent='center';">
+                <img src="image/mac.jpg" alt="Clifford" onerror="this.style.display='none';">
             </div>
             <div class="social-icons">
                 <a href="https://www.facebook.com/profile.php?id=61583525831021&mibextid=ZbWKwL" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -60,15 +60,16 @@
 
             <div class="about-content">
                 <h2>About <span class="highlight">Me</span></h2>
-                <p>I'm a passionate web developer and designer with expertise in creating modern, responsive websites. I focus on delivering high-quality solutions that combine clean code with beautiful design.</p>
-                <p>With experience in HTML5, CSS3, JavaScript, and design principles, I build websites that not only look amazing but perform exceptionally. Every project is crafted with attention to detail and user experience in mind.</p>
+                <p>I'm Clifford, a web developer and artist from Socorro, Surigao del Norte. I enjoy building things from nothing and seeing people actually use them.</p>
+                <p>I've built a social media app with real users, a money and goal tracker, and a website for my mother's banig business. I work with HTML, CSS, JavaScript and Firebase, and when I'm not coding, I draw portraits with a ballpen.</p>
 
                 <div class="badges">
                     <span>💻 HTML</span>
                     <span>🎨 CSS</span>
                     <span>⚡ JavaScript</span>
+                    <span>🔥 Firebase</span>
                     <span>🐍 Python</span>
-                    <span>🎯 UI/UX Design</span>
+                    <span>✏️ Ballpen Art</span>
                 </div>
 
                 <button class="btn-explore" onclick="scrollToSection('services')">Explore Services →</button>
@@ -84,21 +85,21 @@
             <div class="card">
                 <div class="card-icon"><i class="fas fa-code"></i></div>
                 <h3>Web Developer</h3>
-                <p>Custom websites built with modern technologies. Fast, responsive, SEO-optimized, and tailored to your business.</p>
+                <p>Websites and web apps that work well on phones and laptops. Simple, fast, and easy to update.</p>
                 <button class="card-btn" onclick="openServiceModal(0)">Learn More</button>
             </div>
 
             <div class="card">
                 <div class="card-icon"><i class="fas fa-palette"></i></div>
                 <h3>Web Designer</h3>
-                <p>Professional UI/UX design, branding, and visual design services. Stand out with a unique, modern brand identity.</p>
+                <p>Clean layouts, colors, fonts and simple logos for small businesses and personal brands.</p>
                 <button class="card-btn" onclick="openServiceModal(1)">Learn More</button>
             </div>
 
             <div class="card">
                 <div class="card-icon"><i class="fas fa-pencil-ruler"></i></div>
                 <h3>Artist</h3>
-                <p>Custom illustrations, artwork, and digital designs. From portraits to creative pieces in any style you need.</p>
+                <p>Portraits and drawings, mostly with ballpen. I also do digital art. Tell me what you have in mind.</p>
                 <button class="card-btn" onclick="openServiceModal(2)">Learn More</button>
             </div>
         </div>
@@ -109,18 +110,17 @@
         <div class="modal-content">
             <span class="close-modal" onclick="closeServiceModal(0)">&times;</span>
             <h2>💻 Web Developer</h2>
-            <p>I create professional, high-performance websites tailored to your specific business needs.</p>
-            <p><strong>Services Include:</strong></p>
-            <ul style="color: #cbd5e1; padding-left: 20px; margin-bottom: 20px; line-height: 2; font-size: 14px;">
-                <li>✓ Responsive Design - Perfect on all devices</li>
-                <li>✓ Fast Performance - Optimized for speed</li>
-                <li>✓ Interactive Features - Smooth animations</li>
-                <li>✓ Modern Code - HTML5, CSS3, JavaScript</li>
-                <li>✓ SEO Optimization - Improve search rankings</li>
-                <li>✓ Browser Compatible - Works everywhere</li>
-                <li>✓ Full Support - Ongoing assistance included</li>
+            <p>I build websites and web apps for people who need something simple that works.</p>
+            <p><strong>What I can do:</strong></p>
+            <ul class="modal-list">
+                <li>✓ Websites that fit phones and laptops</li>
+                <li>✓ Contact forms that send to your email</li>
+                <li>✓ Apps with login and a database (Firebase)</li>
+                <li>✓ Installable apps for the phone (PWA)</li>
+                <li>✓ Free hosting on GitHub Pages</li>
             </ul>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Get Started Today</button>
+            <p>Tell me what you need and I'll tell you honestly if I can do it.</p>
+            <button class="modal-btn" onclick="closeServiceModal(0); scrollToSection('contact')">Message me</button>
         </div>
     </div>
 
@@ -128,17 +128,15 @@
         <div class="modal-content">
             <span class="close-modal" onclick="closeServiceModal(1)">&times;</span>
             <h2>🎨 Web Designer</h2>
-            <p>Create a stunning brand identity that stands out in your industry.</p>
-            <p><strong>Services Include:</strong></p>
-            <ul style="color: #cbd5e1; padding-left: 20px; margin-bottom: 20px; line-height: 2; font-size: 14px;">
-                <li>✓ Logo Design - Unique & memorable</li>
-                <li>✓ Brand Guidelines - Professional docs</li>
-                <li>✓ Color Palettes - Perfect combinations</li>
-                <li>✓ UI/UX Design - Beautiful interfaces</li>
-                <li>✓ Marketing Materials - All formats</li>
-                <li>✓ Social Media Assets - Ready to use</li>
+            <p>I design clean, easy-to-read pages and simple brand looks.</p>
+            <p><strong>What I can do:</strong></p>
+            <ul class="modal-list">
+                <li>✓ Logo ideas</li>
+                <li>✓ Colors and fonts that go well together</li>
+                <li>✓ Page layouts for websites and apps</li>
+                <li>✓ Graphics for social media</li>
             </ul>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Start Branding</button>
+            <button class="modal-btn" onclick="closeServiceModal(1); scrollToSection('contact')">Message me</button>
         </div>
     </div>
 
@@ -146,17 +144,15 @@
         <div class="modal-content">
             <span class="close-modal" onclick="closeServiceModal(2)">&times;</span>
             <h2>✨ Artist</h2>
-            <p>Custom artwork and illustrations for any project or style you need.</p>
-            <p><strong>Services Include:</strong></p>
-            <ul style="color: #cbd5e1; padding-left: 20px; margin-bottom: 20px; line-height: 2; font-size: 14px;">
-                <li>✓ Portrait Drawings - Realistic & detailed</li>
-                <li>✓ Ballpen Art - Intricate line work</li>
-                <li>✓ Digital Illustration - Modern digital</li>
-                <li>✓ Custom Designs - Any style/concept</li>
-                <li>✓ Fast Delivery - Quick turnaround</li>
-                <li>✓ Quality Guaranteed - Professional</li>
+            <p>I draw portraits and artwork, mostly with a ballpen.</p>
+            <p><strong>What I can do:</strong></p>
+            <ul class="modal-list">
+                <li>✓ Ballpen portraits</li>
+                <li>✓ Digital drawings</li>
+                <li>✓ Custom requests</li>
             </ul>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Commission Now</button>
+            <p>Send me the picture and the size or style you want, and we'll talk about it.</p>
+            <button class="modal-btn" onclick="closeServiceModal(2); scrollToSection('contact')">Message me</button>
         </div>
     </div>
 
@@ -164,294 +160,30 @@
     <section class="portfolio" id="portfolio">
         <h2 class="portfolio-title">My <span>Portfolio</span></h2>
 
-        <div class="projects-container">
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="image/Life lately.jpg" alt="Web Development Project" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>Web Development</h3>
-                    <span class="tag">INTERACTIVE WEBSITES</span>
-                    <p>Professional websites with smooth animations and fully responsive design.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(2, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(2, 'details')">Details</a>
-                        <a href="https://artmac347.github.io/web.development/"  class="details">view project</a>
-                    </div>
-                </div>
-            </div>
+        <p class="portfolio-sub">Click a picture to see it bigger.</p>
 
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="image/design.jpg" alt="Web Design Project" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>Web Design</h3>
-                    <span class="tag">UI/UX DESIGN</span>
-                    <p>Beautiful and intuitive designs that engage users and drive conversions.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(2, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(2, 'details')">Details</a>
-                        <a href="https://web-design-hp3k.onrender.com"  class="details">view project</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="image/Design That Speaks Your Brand.jpg" alt="Logo Design" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>Branding</h3>
-                    <span class="tag">LOGO DESIGN</span>
-                    <p>Professional logos and branding that represent your company perfectly.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(2, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(2, 'details')">Details</a>
-                        <a href="" target="_blank" class="details">view project</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="image/Professional Brand Identity Design _ Modern Logo & Business Branding.jpg" alt="Brand Identity" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>Brand Identity</h3>
-                    <span class="tag">COMPLETE BRANDING</span>
-                    <p>Full brand packages with logos, colors, and comprehensive guidelines.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(2, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(2, 'details')">Details</a>
-                        <a href="https://artmac347.github.io/Killy/" target="_blank" class="details">view project</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="image/ballpin-art.jpg" alt="Ballpen Art" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>Ballpen Art</h3>
-                    <span class="tag">FINE ART</span>
-                    <p>Detailed artwork created with precision and traditional techniques.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(2, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(2, 'details')">Details</a>
-                        <a href="https://artmac347.github.io/Killy/" target="_blank" class="details">view project</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="image/traditional-art.jpg" alt="Traditional Art" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>Traditional Art</h3>
-                    <span class="tag">ILLUSTRATION</span>
-                    <p>Creative digital artwork and illustrations for any project type.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(2, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(2, 'details')">Details</a>
-                        <a href="https://artmac347.github.io/Killy/" target="_blank" class="details">view project</a>
-                    </div>
-                </div>
-            </div>
-                        <div class="project-card">
-                <div class="project-image">
-                    <img src="image/banig-hero.jpg" alt="Project 7" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>traditional banig</h3>
-                    <span class="tag">CATEGORY</span>
-                    <p>Maikling description ng project mo.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(6, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(6, 'details')">Details</a>
-                        <a href="https://artmac347.github.io/traditional-banig/" class="details">view project</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="image/apple-touch-icon.png" alt="Project 8" onerror="this.style.display='none';">
-                </div>
-                <div class="project-content">
-                    <div class="project-dot"></div>
-                    <h3>MEFLUE</h3>
-                    <span class="tag">CATEGORY</span>
-                    <p>this is my MEFLUE APPS PWA.</p>
-                    <div class="project-buttons">
-                        <a class="details" onclick="openModal(7, 'gallery')">View Gallery</a>
-                        <a class="details" onclick="openModal(7, 'details')">Details</a>
-                        <a href="https://artmac347.github.io/MEFLUE/" class="details">view project</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <div class="projects-container" id="projects"></div>
     </section>
 
-    <!-- PROJECT MODALS -->
-    <div id="modal2" class="modal">
-    <div class="modal-content">
-        <span class="close-modal" onclick="closeModal(2)">&times;</span>
-        <h2>🎯 Logo Design Collection</h2>
-
-        <!-- GALLERY lang -->
-        <div class="modal-gallery">
-            <div class="gallery-container">
-                <div class="gallery-item"><img src="image/Life lately.jpg" alt="Logo 1" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="image/Logo2.png" alt="Logo 2" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="image/Logo3.jpg" alt="Logo 3" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="image/Logo4.jpg" alt="Logo 4" onerror="this.style.display='none';"></div>
-            </div>
-        </div>
-
-        <!-- DETAILS lang -->
-        <div class="modal-details">
-            <p>Professional logos that capture brand identity and values perfectly.</p>
-            <p><strong>Logo Features:</strong> 🎨 Unique Design • 📏 Scalable • ⭐ Professional • 💫 Memorable</p>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Get Your Logo Designed</button>
-        </div>
-    </div>
-</div>
-
-         <div id="modal2" class="modal">
-    <div class="modal-content">
-        <span class="close-modal" onclick="closeModal(2)">&times;</span>
-        <h2>🎯 Logo Design Collection</h2>
-
-        <!-- GALLERY lang -->
-        <div class="modal-gallery">
-            <div class="gallery-container">
-                <div class="gallery-item"><img src="image/ballpin-art.jpg" alt="Logo 1" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="image/Logo2.png" alt="Logo 2" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="image/Logo3.jpg" alt="Logo 3" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="image/Logo4.jpg" alt="Logo 4" onerror="this.style.display='none';"></div>
-            </div>
-        </div>
-
-        <!-- DETAILS lang -->
-        <div class="modal-details">
-            <p>Professional logos that capture brand identity and values perfectly.</p>
-            <p><strong>Logo Features:</strong> 🎨 Unique Design • 📏 Scalable • ⭐ Professional • 💫 Memorable</p>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Get Your Logo Designed</button>
-        </div>
-    </div>
-</div>
-
-
-    <div id="modal2" class="modal">
+    <!-- PROJECT MODAL (isa lang, binabago ng js/script.js) -->
+    <div id="projectModal" class="modal">
         <div class="modal-content">
-            <span class="close-modal" onclick="closeModal(2)">&times;</span>
-            <h2>🎯 Logo Design Collection</h2>
-            <p>Professional logos that capture brand identity and values perfectly.</p>
-            <div class="gallery-container">
-                <div class="gallery-item"><img src="m.jpg" alt="Logo 1" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="h.png" alt="Logo 2" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="c.jpg" alt="Logo 3" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="c2.jpg" alt="Logo 4" onerror="this.style.display='none';"></div>
-            </div>
-            <p><strong>Logo Features:</strong> 🎨 Unique Design • 📏 Scalable • ⭐ Professional • 💫 Memorable</p>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Get Your Logo Designed</button>
+            <span class="close-modal" id="pmClose">&times;</span>
+            <h2 id="pmTitle"></h2>
+            <p id="pmDesc"></p>
+            <ul class="modal-list" id="pmList"></ul>
+            <div class="gallery-container" id="pmGallery"></div>
+            <div class="modal-actions" id="pmLinks"></div>
         </div>
     </div>
 
-    <div id="modal3" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeModal(3)">&times;</span>
-            <h2>💼 Brand Identity Package</h2>
-            <p>Complete branding solutions for businesses and startups.</p>
-            <div class="gallery-container">
-                <div class="gallery-item"><img src="h.png" alt="Brand 1" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="m.jpg" alt="Brand 2" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="c.jpg" alt="Brand 3" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="c2.jpg" alt="Brand 4" onerror="this.style.display='none';"></div>
-            </div>
-            <p><strong>Package Includes:</strong> 🎯 Logo • 🎨 Color Palette • 🔤 Typography • 📋 Brand Guidelines</p>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Start Your Branding</button>
-        </div>
-    </div>
-
-    <div id="modal4" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeModal(4)">&times;</span>
-            <h2>✏️ Ballpen Art Collection</h2>
-            <p>Detailed artwork created with precision using traditional ballpen techniques.</p>
-            <div class="gallery-container">
-                <div class="gallery-item"><img src="eye.jpg" alt="Art 1" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="pac.jpg" alt="Art 2" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="m.jpg" alt="Art 3" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="h.png" alt="Art 4" onerror="this.style.display='none';"></div>
-            </div>
-            <p><strong>Art Qualities:</strong> 🎨 Detailed • 📏 Precise • ✨ Creative • ⭐ Professional</p>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Commission Artwork</button>
-        </div>
-    </div>
-
-    <div id="modal5" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeModal(5)">&times;</span>
-            <h2>🎭 Digital Art & Illustration</h2>
-            <p>Creative digital artwork and illustrations for projects of all kinds.</p>
-            <div class="gallery-container">
-                <div class="gallery-item"><img src="pac.jpg" alt="Illustration 1" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="eye.jpg" alt="Illustration 2" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="c.jpg" alt="Illustration 3" onerror="this.style.display='none';"></div>
-                <div class="gallery-item"><img src="c2.jpg" alt="Illustration 4" onerror="this.style.display='none';"></div>
-            </div>
-            <p><strong>Illustration Styles:</strong> 🎨 Digital • ✨ Creative • 🎯 Custom • 💎 High Quality</p>
-            <button class="modal-btn" onclick="scrollToSection('contact')">Request Illustration</button>
-        </div>
-    </div>
-
-        <div id="modal6" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeModal(6)">&times;</span>
-            <h2>traditional banig</h2>
-
-            <div class="modal-gallery">
-                <div class="gallery-container">
-                    <div class="gallery-item"><img src="image/project7-1.jpg" alt="Project 7 - 1" onerror="this.style.display='none';"></div>
-                    <div class="gallery-item"><img src="image/project7-2.jpg" alt="Project 7 - 2" onerror="this.style.display='none';"></div>
-                </div>
-            </div>
-
-            <div class="modal-details">
-                <p>Description ng project.</p>
-                <button class="modal-btn" onclick="scrollToSection('contact')">Get Started</button>
-            </div>
-        </div>
-    </div>
-
-    <div id="modal7" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeModal(7)">&times;</span>
-            <h2>MEFLUE</h2>
-
-            <div class="modal-gallery">
-                <div class="gallery-container">
-                    <div class="gallery-item"><img src="image/meflue-2.jpg" alt="meflue" onerror="this.style.display='none';"></div>
-                    <div class="gallery-item"><img src="image/meflue-1.jpg" alt="Project 8 - 2" onerror="this.style.display='none';"></div>
-                </div>
-            </div>
-
-            <div class="modal-details">
-                <p>Description ng project.</p>
-                <button class="modal-btn" onclick="scrollToSection('contact')">Get Started</button>
-            </div>
-        </div>
+    <!-- LIGHTBOX (malaking picture) -->
+    <div id="lightbox" class="lightbox">
+        <button class="lb-btn lb-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
+        <button class="lb-btn lb-prev" id="lightboxPrev" type="button" aria-label="Previous">&#8249;</button>
+        <img id="lightboxImg" alt="">
+        <button class="lb-btn lb-next" id="lightboxNext" type="button" aria-label="Next">&#8250;</button>
+        <div class="lb-cap" id="lightboxCap"></div>
     </div>
 
     <!-- CONTACT SECTION -->
@@ -473,7 +205,7 @@
                         <div class="info-icon">📱</div>
                         <div>
                             <h3>Phone</h3>
-                            <p>+63 985 617 9228</p>
+                            <p>+63</p>
                         </div>
                     </div>
 
@@ -517,7 +249,7 @@
 
     <div class="form-group">
         <label for="message">Message</label>
-        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+        <textarea id="message" name="message" placeholder="Tell me about your project or what you need..." required></textarea>
     </div>
 
     <!-- spam trap (Web3Forms) -->
@@ -533,7 +265,7 @@
 
     <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Clifford - Web Developer & Designer. All rights reserved.   <a href="https://onlinejobs.ph" target="_blank">Available on OnlineJobs.Ph</a></p>
+        <p>&copy; 2026 Clifford. All rights reserved.   <a href="https://www.onlinejobs.ph/jobseekers/info/4924959" target="_blank" rel="noopener">Hire me on OnlineJobs.ph</a></p>
     </footer>
 
 <script src="js/script.js"></script>
