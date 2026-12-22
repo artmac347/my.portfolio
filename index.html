@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clifford | Web Developer & Artist</title>
     <meta name="description" content="Portfolio of Clifford from Surigao del Norte, Philippines: websites, web apps and ballpen art.">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,800;0,900;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     
@@ -17,24 +17,28 @@
 
     <!-- NAVIGATION -->
     <nav id="navbar">
-        <a onclick="scrollToSection('home')">Home</a>
-        <a onclick="scrollToSection('about')">About</a>
-        <a onclick="scrollToSection('services')">Services</a>
-        <a onclick="scrollToSection('portfolio')">Portfolio</a>
-        <a onclick="scrollToSection('contact')">Contact</a>
+        <span class="nav-logo" onclick="scrollToSection('home')">C<b>.</b></span>
+        <div class="nav-links">
+            <a onclick="scrollToSection('about')">About</a>
+            <a onclick="scrollToSection('services')">Services</a>
+            <a onclick="scrollToSection('portfolio')">Projects</a>
+            <a onclick="scrollToSection('contact')">Contact</a>
+        </div>
+        <button class="nav-cta" onclick="scrollToSection('contact')">Hire me</button>
     </nav>
 
     <!-- HERO SECTION -->
     <section class="hero" id="home">
         <div class="hero-content">
-            <h1>Clifford</h1>
+            <div class="hero-badge"><i></i>Available for hire · Surigao del Norte, Philippines · Remote</div>
+            <h1>Clifford <em>builds things.</em></h1>
             <div class="typing-container">
                 <div class="typing-text" id="typingText">Web Developer</div>
             </div>
             <p>Hi, I'm Clifford from Surigao del Norte. I build simple websites and web apps that work well on phones, and I draw with ballpen on the side. I like making things that are easy to use and nice to look at.</p>
             <div class="buttons">
-                <button class="btn" onclick="downloadCV()">📥 Download CV</button>
-                <button class="btn" onclick="scrollToSection('contact')">📧 Contact Me</button>
+                <button class="btn" onclick="scrollToSection('portfolio')">See my work →</button>
+                <button class="btn ghost" onclick="downloadCV()">Download CV ↓</button>
             </div>
         </div>
 
