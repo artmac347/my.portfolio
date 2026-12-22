@@ -53,7 +53,7 @@ const PROJECTS = [
         desc: 'A design project where I focused on a clean layout that is easy to read and use.',
         details: ['Clean layout', 'Simple colors and fonts'],
         images: ['image/design.jpg'],
-        url: 'https://web-design-hp3k.onrender.com'
+        url: 'https://artmac347.github.io/web-design/'
     },
     {
         title: 'Logo Design',
