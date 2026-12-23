@@ -19,13 +19,14 @@
     <nav id="navbar">
         <span class="nav-logo" onclick="scrollToSection('home')">C<b>.</b></span>
         <div class="nav-links">
-            <a onclick="scrollToSection('portfolio')">Projects</a>
-            <a onclick="scrollToSection('skills')">Skills</a>
-            <a onclick="scrollToSection('experience')">Experience</a>
-            <a onclick="scrollToSection('about')">About</a>
-            <a onclick="scrollToSection('contact')">Contact</a>
+            <a href="#portfolio">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
         </div>
         <button class="nav-cta" onclick="scrollToSection('contact')">Hire me</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">&#8942;</button>
     </nav>
 
     <!-- HERO SECTION -->
@@ -36,7 +37,9 @@
             <div class="typing-container">
                 <div class="typing-text" id="typingText">Web Developer</div>
             </div>
-            <p>Hi, I'm Clifford from Surigao del Norte. I build simple websites and web apps that work well on phones, and I draw with ballpen on the side. I like making things that are easy to use and nice to look at.</p>
+            <p class="story">Hi, I'm Clifford, 19 years old, from Socorro, Surigao del Norte. I work in construction, and my dream is to become a web developer.</p>
+            <p class="story">I started teaching myself in 2025, one project at a time. So far I've built MEFLUE, a social media app, a money and goal tracker, and a website for my mother's banig business. I also draw with a ballpen.</p>
+            <p class="story">I'm still learning, and I'm looking for a chance to prove what I can do.</p>
             <div class="buttons">
                 <button class="btn" onclick="scrollToSection('portfolio')">See my work →</button>
                 <button class="btn ghost" onclick="downloadCV()">Download CV ↓</button>

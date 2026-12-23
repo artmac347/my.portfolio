@@ -1,4 +1,4 @@
-// ============ MGA PROJECT (dito mo lang i-edit ang mga projects) ============
+ // ============ MGA PROJECT (dito mo lang i-edit ang mga projects) ============
 // images: lagay ang mga picture na nasa folder na "image". Kapag walang file, kusa itong hindi ipapakita.
 // url: iwanang "" kung wala pang link (mawawala ang "Visit" button).
 const PROJECTS = [
@@ -382,3 +382,17 @@ function downloadCV() {
     link.click();
     document.body.removeChild(link);
 }
+
+// ============ MENU SA CELLPHONE (3 dots) ============
+const navEl = document.getElementById('navbar');
+const menuBtn = document.getElementById('menuBtn');
+function setMenu(open) {
+    navEl.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+}
+menuBtn.addEventListener('click', () => setMenu(!navEl.classList.contains('open')));
+// sasara kapag pumili ng link, nag-click sa labas, o nag-Escape
+document.addEventListener('click', e => {
+    if (!e.target.closest('#menuBtn')) setMenu(false);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
