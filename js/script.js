@@ -56,36 +56,12 @@ const PROJECTS = [
         url: 'https://artmac347.github.io/web-design/'
     },
     {
-        title: 'Logo Design',
-        tag: 'BRANDING',
-        desc: 'Logo ideas I made for different kinds of brands.',
-        details: ['Simple, easy-to-remember logos', 'Made to look good on small and big sizes'],
-        images: ['image/Design That Speaks Your Brand.jpg', 'image/Logo2.png', 'image/Logo3.jpg', 'image/Logo4.jpg'],
-        url: ''
-    },
-    {
-        title: 'Brand Identity',
-        tag: 'BRANDING',
-        desc: 'A small brand package with logo, colors and style.',
-        details: ['Logo', 'Color palette', 'Fonts and style'],
-        images: ['image/Professional Brand Identity Design _ Modern Logo & Business Branding.jpg'],
-        url: 'https://artmac347.github.io/Killy/'
-    },
-    {
-        title: 'Ballpen Art',
-        tag: 'ART',
-        desc: 'Portraits and drawings that I make with a ballpen, line by line.',
-        details: ['Portraits', 'Detailed line work'],
-        images: ['image/ballpin-art.jpg', 'image/eye.jpg', 'image/pac.jpg'],
-        url: 'https://artmac347.github.io/Killy/'
-    },
-    {
         title: 'Traditional Art',
         tag: 'ART',
         desc: 'Drawings and illustrations made by hand and in digital form.',
         details: ['Hand-drawn pieces', 'Digital illustrations'],
         images: ['image/traditional-art.jpg', 'image/m.jpg', 'image/h.png', 'image/c.jpg', 'image/c2.jpg'],
-        url: 'https://artmac347.github.io/Killy/'
+        url: 'https://artmac347.github.io/traditional-art/'
     }
 ];
 

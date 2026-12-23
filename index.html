@@ -19,9 +19,10 @@
     <nav id="navbar">
         <span class="nav-logo" onclick="scrollToSection('home')">C<b>.</b></span>
         <div class="nav-links">
-            <a onclick="scrollToSection('about')">About</a>
-            <a onclick="scrollToSection('services')">Services</a>
             <a onclick="scrollToSection('portfolio')">Projects</a>
+            <a onclick="scrollToSection('skills')">Skills</a>
+            <a onclick="scrollToSection('experience')">Experience</a>
+            <a onclick="scrollToSection('about')">About</a>
             <a onclick="scrollToSection('contact')">Contact</a>
         </div>
         <button class="nav-cta" onclick="scrollToSection('contact')">Hire me</button>
@@ -55,118 +56,52 @@
         </div>
     </section>
 
-    <!-- ABOUT SECTION -->
-    <section class="about" id="about">
-        <div class="about-container">
-            <div class="about-image">
-                <img src="image/mac.jpg" alt="Clifford - Web Developer" onerror="this.style.display='none';">
-            </div>
-
-            <div class="about-content">
-                <h2>About <span class="highlight">Me</span></h2>
-                <p>I'm Clifford, a web developer and artist from Socorro, Surigao del Norte. I enjoy building things from nothing and seeing people actually use them.</p>
-                <p>I've built a social media app with real users, a money and goal tracker, and a website for my mother's banig business. I work with HTML, CSS, JavaScript and Firebase, and when I'm not coding, I draw portraits with a ballpen.</p>
-
-                <div class="badges">
-                    <span>💻 HTML</span>
-                    <span>🎨 CSS</span>
-                    <span>⚡ JavaScript</span>
-                    <span>🔥 Firebase</span>
-                    <span>🐍 Python</span>
-                    <span>✏️ Ballpen Art</span>
-                </div>
-
-                <button class="btn-explore" onclick="scrollToSection('services')">Explore Services →</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- SERVICES SECTION -->
-    <section class="services" id="services">
-        <h2 class="services-title">My <span>Services</span></h2>
-
-        <div class="cards">
-            <div class="card">
-                <div class="card-icon"><i class="fas fa-code"></i></div>
-                <h3>Web Developer</h3>
-                <p>Websites and web apps that work well on phones and laptops. Simple, fast, and easy to update.</p>
-                <button class="card-btn" onclick="openServiceModal(0)">Learn More</button>
-            </div>
-
-            <div class="card">
-                <div class="card-icon"><i class="fas fa-palette"></i></div>
-                <h3>Web Designer</h3>
-                <p>Clean layouts, colors, fonts and simple logos for small businesses and personal brands.</p>
-                <button class="card-btn" onclick="openServiceModal(1)">Learn More</button>
-            </div>
-
-            <div class="card">
-                <div class="card-icon"><i class="fas fa-pencil-ruler"></i></div>
-                <h3>Artist</h3>
-                <p>Portraits and drawings, mostly with ballpen. I also do digital art. Tell me what you have in mind.</p>
-                <button class="card-btn" onclick="openServiceModal(2)">Learn More</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- SERVICE MODALS -->
-    <div id="service-modal-0" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeServiceModal(0)">&times;</span>
-            <h2>💻 Web Developer</h2>
-            <p>I build websites and web apps for people who need something simple that works.</p>
-            <p><strong>What I can do:</strong></p>
-            <ul class="modal-list">
-                <li>✓ Websites that fit phones and laptops</li>
-                <li>✓ Contact forms that send to your email</li>
-                <li>✓ Apps with login and a database (Firebase)</li>
-                <li>✓ Installable apps for the phone (PWA)</li>
-                <li>✓ Free hosting on GitHub Pages</li>
-            </ul>
-            <p>Tell me what you need and I'll tell you honestly if I can do it.</p>
-            <button class="modal-btn" onclick="closeServiceModal(0); scrollToSection('contact')">Message me</button>
-        </div>
-    </div>
-
-    <div id="service-modal-1" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeServiceModal(1)">&times;</span>
-            <h2>🎨 Web Designer</h2>
-            <p>I design clean, easy-to-read pages and simple brand looks.</p>
-            <p><strong>What I can do:</strong></p>
-            <ul class="modal-list">
-                <li>✓ Logo ideas</li>
-                <li>✓ Colors and fonts that go well together</li>
-                <li>✓ Page layouts for websites and apps</li>
-                <li>✓ Graphics for social media</li>
-            </ul>
-            <button class="modal-btn" onclick="closeServiceModal(1); scrollToSection('contact')">Message me</button>
-        </div>
-    </div>
-
-    <div id="service-modal-2" class="modal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeServiceModal(2)">&times;</span>
-            <h2>✨ Artist</h2>
-            <p>I draw portraits and artwork, mostly with a ballpen.</p>
-            <p><strong>What I can do:</strong></p>
-            <ul class="modal-list">
-                <li>✓ Ballpen portraits</li>
-                <li>✓ Digital drawings</li>
-                <li>✓ Custom requests</li>
-            </ul>
-            <p>Send me the picture and the size or style you want, and we'll talk about it.</p>
-            <button class="modal-btn" onclick="closeServiceModal(2); scrollToSection('contact')">Message me</button>
-        </div>
-    </div>
-
-    <!-- PORTFOLIO SECTION -->
+        <!-- PORTFOLIO SECTION -->
     <section class="portfolio" id="portfolio">
         <h2 class="portfolio-title">My <span>Portfolio</span></h2>
 
         <p class="portfolio-sub">Click a picture to see it bigger.</p>
 
         <div class="projects-container" id="projects"></div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="services skills" id="skills">
+        <h2 class="services-title">My <span>Skills</span></h2>
+
+        <div class="cards skills-grid">
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-code"></i></div>
+                <h3>Front-end</h3>
+                <div class="skill-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive design</span><span>PWA (installable apps)</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-database"></i></div>
+                <h3>Back-end &amp; Data</h3>
+                <div class="skill-tags">
+                    <span>Firebase</span><span>Firestore</span><span>Authentication</span><span>Python</span><span>Contact forms (Web3Forms)</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fab fa-git-alt"></i></div>
+                <h3>Tools &amp; Workflow</h3>
+                <div class="skill-tags">
+                    <span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>VS Code</span><span>Debugging</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-pencil-ruler"></i></div>
+                <h3>Design &amp; Art</h3>
+                <div class="skill-tags">
+                    <span>UI layouts</span><span>Logo ideas</span><span>Colors &amp; fonts</span><span>Ballpen art</span><span>Digital art</span>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- PROJECT MODAL (isa lang, binabago ng js/script.js) -->
@@ -189,6 +124,107 @@
         <button class="lb-btn lb-next" id="lightboxNext" type="button" aria-label="Next">&#8250;</button>
         <div class="lb-cap" id="lightboxCap"></div>
     </div>
+
+    <!-- EXPERIENCE SECTION -->
+    <section class="experience" id="experience">
+        <h2 class="services-title">Experience &amp; <span>Projects</span></h2>
+        <p class="exp-intro">I started in 2025 and I'm still learning. I'm a construction worker, so these are not job titles. They are real things I built, one project at a time.</p>
+
+        <div class="exp-grid">
+            <div class="about-content timeline">
+                <div class="t-item current">
+                    <div class="t-date">2025 — Present <em>Current</em></div>
+                    <h3>Self-taught Web Developer</h3>
+                    <div class="t-org">Independent · Surigao del Norte, Philippines</div>
+                    <ul>
+                        <li>Teaching myself web development by building real projects, one at a time.</li>
+                        <li>Working with HTML, CSS, JavaScript and Firebase, and using Git and GitHub to keep my work organized.</li>
+                    </ul>
+                </div>
+
+                <div class="t-item">
+                    <div class="t-date">Project</div>
+                    <h3>MEFLUE <small>(Social Media App)</small></h3>
+                    <div class="t-org">Personal project · Live with real users</div>
+                    <ul>
+                        <li>Built a social app with a feed, profiles, stories and messages that installs on the phone like an app.</li>
+                        <li>A small group of real users is already on it, and I learn from whatever breaks.</li>
+                    </ul>
+                </div>
+
+                <div class="t-item">
+                    <div class="t-date">Project</div>
+                    <h3>Money &amp; Goal Tracker</h3>
+                    <div class="t-org">Personal project</div>
+                    <ul>
+                        <li>Built a simple app to keep track of money and savings goals.</li>
+                    </ul>
+                </div>
+
+                <div class="t-item">
+                    <div class="t-date">Project</div>
+                    <h3>Banig Business Website</h3>
+                    <div class="t-org">For my mother's business · Surigao del Norte</div>
+                    <ul>
+                        <li>Made a website so her woven banig products can be seen online.</li>
+                    </ul>
+                </div>
+
+                <div class="t-item">
+                    <div class="t-date">Project</div>
+                    <h3>This Portfolio</h3>
+                    <div class="t-org">Personal project · GitHub Pages</div>
+                    <ul>
+                        <li>Designed and built this site, including the project gallery and a contact form that sends to my email.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="about-content exp-side">
+                <div class="card side-card">
+                    <span class="side-label">What I'm learning</span>
+                    <div class="side-row"><b>JS</b><div><p>JavaScript</p><small>Practicing in real projects</small></div></div>
+                    <div class="side-row"><b>FB</b><div><p>Firebase</p><small>Login and database</small></div></div>
+                    <div class="side-row"><b>GIT</b><div><p>Git &amp; GitHub</p><small>Saving and sharing my code</small></div></div>
+                </div>
+
+                <div class="card side-card">
+                    <span class="side-label">Background</span>
+                    <p class="side-big">Construction worker</p>
+                    <small>Self-taught developer · Surigao del Norte, Philippines</small>
+                </div>
+
+                <div class="card side-card stat-card">
+                    <div class="stat-num">5<span>+</span></div>
+                    <p>projects built since 2025: a social app, a tracker, a business website and this portfolio.</p>
+                    <button class="btn" onclick="downloadCV()">Download full CV ↓</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <h2 class="about-title">About <span>me</span></h2>
+
+            <div class="about-grid">
+                <div class="about-content about-text">
+                    <p>I'm a web developer and artist from Socorro, Surigao del Norte. I build websites and web apps that real people use, and I enjoy making something from nothing and watching it get used.</p>
+                    <p>I've built MEFLUE, a social media app with real users, a money and goal tracker, and a website for my mother's banig business. I pick simple tools that work well on phones: HTML, CSS, JavaScript and Firebase.</p>
+                    <p>When I'm not coding, I draw portraits with a ballpen. I like the whole loop: talking to the person who needs it, designing it, building it, and seeing it go live.</p>
+                </div>
+
+                <div class="about-content about-cards">
+                    <div class="info-card"><span>Role</span><p>Web Developer · Web Designer · Artist</p></div>
+                    <div class="info-card"><span>Core stack</span><p>HTML · CSS · JavaScript · Firebase </p></div>
+                    <div class="info-card"><span>Currently</span><p>Building MEFLUE, my own social app · Open for web projects</p></div>
+                    <div class="info-card"><span>Location</span><p>Socorro, Surigao del Norte, Philippines</p></div>
+                    <div class="info-card"><span>Email</span><p><a href="mailto:artmac437@gmail.com">artmac437@gmail.com</a></p></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- CONTACT SECTION -->
     <section class="contact" id="contact">
