@@ -1,4 +1,4 @@
-:root{--bg:#faf9f7;--ink:#111114;--mute:#5d5d66;--line:#e8e6e1;--card:#fff;--acc:#5b35c4;--acc2:#f1ecfc;--serif:'Fraunces',Georgia,serif}
+ :root{--bg:#faf9f7;--ink:#111114;--mute:#5d5d66;--line:#e8e6e1;--card:#fff;--acc:#5b35c4;--acc2:#f1ecfc;--serif:'Fraunces',Georgia,serif}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
@@ -225,3 +225,10 @@ section{scroll-margin-top:68px}
   .buttons{justify-content:flex-start}
   .typing-container{margin:18px 0 14px}
 }
+
+/* ===== MENU: tatlong guhit na nagiging X ===== */
+.menu-btn span{display:block;width:22px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s}
+@media(max-width:960px){.menu-btn{align-content:center;justify-content:center;gap:5px}}
+nav.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.open .menu-btn span:nth-child(2){opacity:0}
+nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
