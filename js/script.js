@@ -4,6 +4,7 @@
 const PROJECTS = [
     {
         title: 'MEFLUE',
+        caseId: 'meflue',
         tag: 'SOCIAL APP · PWA',
         desc: 'A social media app I built from scratch. You can sign up, post photos, like, comment, follow people, and chat. It runs on Firebase and installs on your phone like a real app.',
         details: [
@@ -17,6 +18,7 @@ const PROJECTS = [
     },
     {
         title: 'Banig ni Mama',
+        caseId: 'banig',
         tag: 'BUSINESS WEBSITE',
         desc: "A simple website for my mother's handwoven banig (traditional mats). People can see the designs and contact us.",
         details: [
@@ -29,6 +31,7 @@ const PROJECTS = [
     },
     {
         title: 'LOCKED IN',
+        caseId: 'lockedin',
         tag: 'LIFE TRACKER · PWA',
         desc: 'My own tracker app for money, work and daily goals. It works on my phone even without internet and keeps the data on my device.',
         details: [
@@ -41,6 +44,7 @@ const PROJECTS = [
     },
     {
         title: 'Web Development',
+        caseId: 'webdev',
         tag: 'PRACTICE WEBSITE',
         desc: 'A website where I practiced smooth animations and layouts that fit phones and laptops.',
         details: ['Responsive layout', 'Scroll animations'],
@@ -49,6 +53,7 @@ const PROJECTS = [
     },
     {
         title: 'Web Design',
+        caseId: 'webdesign',
         tag: 'UI DESIGN',
         desc: 'A design project where I focused on a clean layout that is easy to read and use.',
         details: ['Clean layout', 'Simple colors and fonts'],
@@ -57,6 +62,7 @@ const PROJECTS = [
     },
     {
         title: 'Traditional Art',
+        caseId: 'art',
         tag: 'ART',
         desc: 'Drawings and illustrations made by hand and in digital form.',
         details: ['Hand-drawn pieces', 'Digital illustrations'],
@@ -151,7 +157,14 @@ PROJECTS.forEach((p, idx) => {
     const more = h('button', 'details', 'View Gallery & Details');
     more.type = 'button';
     more.addEventListener('click', () => openProject(idx));
-    btns.append(more);
+    if (p.caseId) {
+        // may sariling page ang project na ito (case.html)
+        const cs = h('a', 'details', 'Case study →');
+        cs.href = 'case.html?p=' + p.caseId;
+        btns.append(cs);
+    } else {
+        btns.append(more);
+    }
     if (p.url) {
         const a = h('a', 'details', 'Visit project');
         a.href = p.url;

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case study | Clifford</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,800;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#111019;color:#f3f2f8;line-height:1.7}
+a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid #2b2a38;font-weight:600}
+header a{color:#b9a6f7;white-space:nowrap}
+main{max-width:820px;margin:0 auto;padding:48px 22px 70px}
+.kicker{color:#b9a6f7;font-weight:700;font-size:14px}
+h1,h2{font-family:'Fraunces',Georgia,serif;line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(36px,8vw,62px);margin:16px 0 20px}
+h2{font-size:28px;margin:52px 0 12px}
+p,li{color:#c3c1d0}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 36px}
+.btn{padding:13px 24px;border-radius:99px;border:1px solid #3a3850;font-weight:600}
+.btn.main{background:#6b47d6;border-color:#6b47d6;color:#fff}
+.shots{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.shots img{max-width:100%;max-height:560px;border-radius:18px;border:1px solid #2b2a38}
+ul{list-style:none}
+li{padding:12px 0;border-bottom:1px solid #2b2a38}
+li:before{content:"✓";color:#b9a6f7;margin-right:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#1e1c2b;border:1px solid #2b2a38;border-radius:99px;padding:6px 14px;font-size:14px}
+</style>
+</head>
+<body>
+<header><a href="index.html#portfolio">← Back</a><a id="topLink" target="_blank" rel="noopener">Visit project →</a></header>
+<main id="main"></main>
+<script>
+// ===== DITO MO I-EDIT ANG KWENTO NG BAWAT PROJECT =====
+// why / learned: isulat mo sa sarili mong salita. Kapag "" hindi lalabas.
+const CASES = {
+  meflue: {
+    name: 'MEFLUE', kicker: 'Social media app · PWA',
+    headline: 'A social app I built from scratch',
+    summary: 'People can sign up, post photos, like, comment, follow each other and chat. It runs on Firebase and installs on a phone like a real app.',
+    features: ['Accounts with email verification', 'Posts and photo posts', 'Follows and notifications', 'Messenger', 'Installable on the phone (PWA)'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'PWA'],
+    images: ['image/meflue-2.jpg', 'image/apple-touch-icon.png'],
+    url: 'https://artmac347.github.io/MEFLUE/', why: '', learned: ''
+  },
+  banig: {
+    name: 'Banig ni Mama', kicker: 'Business website',
+    headline: "Putting my mother's handwoven banig online",
+    summary: "A simple website for my mother's banig business. People can see the designs and get in touch.",
+    features: ['Mobile-friendly layout', 'Search for designs', 'Contact details and a copy-number button for GCash'],
+    stack: ['HTML', 'CSS', 'JavaScript'],
+    images: ['image/banig-hero.jpg', 'image/banig-diamond.jpg', 'image/project7-1.jpg', 'image/project7-2.jpg'],
+    url: 'https://artmac347.github.io/traditional-banig/', why: '', learned: ''
+  },
+  lockedin: {
+    name: 'LOCKED IN', kicker: 'Life tracker · PWA',
+    headline: 'Money, work and goals in one place, even offline',
+    summary: 'My own tracker app. It works on my phone without internet and keeps the data on my device.',
+    features: ['Wallets, income, expenses and transfers', 'Work and goal tracking', 'Works offline (PWA)'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'PWA'],
+    images: ['image/lockin.jpg', 'image/lockedin-2.jpg'],
+    url: 'https://artmac347.github.io/my.tracker/', why: '', learned: ''
+  },
+  webdev: {
+    name: 'Web Development', kicker: 'Practice website',
+    headline: 'Where I practice animations and layouts',
+    summary: 'A website where I practiced smooth animations and layouts that fit phones and laptops.',
+    features: ['Responsive layout', 'Scroll animations'],
+    stack: ['HTML', 'CSS', 'JavaScript'],
+    images: ['image/Life lately.jpg'],
+    url: 'https://artmac347.github.io/web.development/', why: '', learned: ''
+  },
+  webdesign: {
+    name: 'Web Design', kicker: 'UI design',
+    headline: 'Keeping it clean and easy to read',
+    summary: 'A design project where I focused on a clean layout that is easy to read and use.',
+    features: ['Clean layout', 'Simple colors and fonts'],
+    stack: ['HTML', 'CSS'],
+    images: ['image/design.jpg'],
+    url: 'https://artmac347.github.io/web-design/', why: '', learned: ''
+  },
+  art: {
+    name: 'Traditional Art', kicker: 'Art',
+    headline: 'Drawing by hand and on screen',
+    summary: 'Drawings and illustrations made by hand and in digital form.',
+    features: ['Hand-drawn pieces', 'Digital illustrations'],
+    stack: ['Hand drawing', 'Digital illustration'],
+    images: ['image/traditional-art.jpg', 'image/m.jpg', 'image/h.png', 'image/c.jpg', 'image/c2.jpg'],
+    url: 'https://artmac347.github.io/traditional-art/', why: '', learned: '',
+    liveLabel: 'See the gallery →', featuresTitle: "What's inside", stackTitle: 'Mediums'
+  }
+};
+
+const c = CASES[new URLSearchParams(location.search).get('p')];
+const main = document.getElementById('main');
+const topLink = document.getElementById('topLink');
+function add(parent, tag, text, cls) {
+  const e = document.createElement(tag);
+  if (text) e.textContent = text;
+  if (cls) e.className = cls;
+  parent.append(e);
+  return e;
+}
+if (!c) {
+  location.replace('index.html#portfolio');
+} else {
+  document.title = c.name + ' · Case study | Clifford';
+  topLink.href = c.url;
+  add(main, 'div', c.name + ' · ' + c.kicker, 'kicker');
+  add(main, 'h1', c.headline);
+  add(main, 'p', c.summary);
+  const b = add(main, 'div', '', 'buttons');
+  const live = add(b, 'a', c.liveLabel || 'Try it live →', 'btn main');
+  live.href = c.url; live.target = '_blank'; live.rel = 'noopener';
+  add(b, 'a', 'Contact me', 'btn').href = 'index.html#contact';
+  const shots = add(main, 'div', '', 'shots');
+  c.images.forEach(src => {
+    const img = add(shots, 'img');
+    img.alt = c.name + ' screenshot';
+    img.onerror = () => img.remove();   // walang file = hindi ipapakita
+    img.src = src;
+  });
+  if (c.why) { add(main, 'h2', 'Why I built it'); add(main, 'p', c.why); }
+  add(main, 'h2', c.featuresTitle || 'What it can do');
+  const ul = add(main, 'ul');
+  c.features.forEach(f => add(ul, 'li', f));
+  add(main, 'h2', c.stackTitle || 'Built with');
+  const chips = add(main, 'div', '', 'chips');
+  c.stack.forEach(s => add(chips, 'span', s));
+  if (c.learned) { add(main, 'h2', 'What I learned'); add(main, 'p', c.learned); }
+}
+</script>
+</body>
+</html>
