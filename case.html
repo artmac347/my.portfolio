@@ -38,11 +38,26 @@ li:before{content:"✓";color:#b9a6f7;margin-right:10px}
 const CASES = {
   meflue: {
     name: 'MEFLUE', kicker: 'Social media app · PWA',
-    headline: 'A social app I built from scratch',
-    summary: 'People can sign up, post photos, like, comment, follow each other and chat. It runs on Firebase and installs on a phone like a real app.',
-    features: ['Accounts with email verification', 'Posts and photo posts', 'Follows and notifications', 'Messenger', 'Installable on the phone (PWA)'],
-    stack: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'PWA'],
-    images: ['image/meflue-2.jpg', 'image/apple-touch-icon.png'],
+    headline: 'A full social app I built from scratch',
+    summary: 'People can sign up, post photos and videos, react, comment, follow each other, share stories, watch reels and chat. It runs on Firebase, has safety tools and an app lock, and installs on a phone like a real app.',
+    features: [
+      'Accounts with email verification (only verified emails can post, message or follow)',
+      'Photo and video posts, with six quick reactions and more emoji, plus comments',
+      'Reels tab for video posts, with swipe up and down, like, comment, share and mute',
+      'Stories that disappear after 24 hours',
+      'Follows, friend requests and a search for people',
+      'Messenger with real-time chat',
+      'Notifications inside the app, plus phone notifications when the app is in the background',
+      'Instagram-style profile with a post grid and a post viewer',
+      'Report posts, block and unblock people, and community guidelines',
+      'App lock with a PIN and fingerprint or face unlock, saved only on the device',
+      'Settings for account, privacy, dark or light theme, sounds, and deleting your account',
+      'Privacy Policy and Terms of Use pages',
+      'Installable on the phone (PWA), with the Android back button working like a real app'
+    ],
+    stack: ['HTML', 'CSS', 'JavaScript', 'Firebase Auth', 'Firestore', 'Firebase App Check', 'Cloudinary (videos)', 'WebAuthn', 'PWA'],
+    featuresTitle: 'What it can do', stackTitle: 'Built with',
+    images: ['image/meflue-1.jpg', 'image/meflue-2.jpg', 'image/apple-touch-icon.png'],
     url: 'https://artmac347.github.io/MEFLUE/', why: '', learned: ''
   },
   banig: {
