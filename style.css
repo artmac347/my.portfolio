@@ -232,3 +232,6 @@ section{scroll-margin-top:68px}
 nav.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 nav.open .menu-btn span:nth-child(2){opacity:0}
 nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.story-link{display:inline-block;margin-top:8px;color:#fff;border:1px solid #6f6e79;border-radius:99px;padding:12px 24px;font-weight:600;text-decoration:none;transition:.25s}
+.story-link:hover{background:#fff;color:#111114}

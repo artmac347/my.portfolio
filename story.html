@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Story | Clifford</title>
+<meta name="description" content="How a construction worker from Socorro, Surigao del Norte taught himself web development.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,800;0,900;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf9f7;--ink:#111114;--mute:#5d5d66;--line:#e8e6e1;--acc:#5b35c4;--acc2:#f1ecfc}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--line);font-weight:600;position:sticky;top:0;background:rgba(250,249,247,.92);backdrop-filter:blur(10px);z-index:5}
+header a:last-child{color:var(--acc)}
+main{max-width:900px;margin:0 auto;padding:56px 22px 80px}
+.kicker{color:var(--acc);font-weight:700;font-size:14px;letter-spacing:.04em}
+h1,h2{font-family:'Fraunces',Georgia,serif;letter-spacing:-.02em;line-height:1.1}
+h1{font-size:clamp(44px,10vw,84px);font-weight:900;margin:14px 0 26px}
+h1 em{color:var(--acc);font-weight:400}
+h2{font-size:30px;font-weight:800;margin:56px 0 14px}
+p{color:var(--mute);font-size:18px;margin-bottom:18px}
+.lead{color:var(--ink);font-size:20px}
+.gallery{columns:3 230px;column-gap:14px;margin:26px 0 8px}
+figure{break-inside:avoid;margin-bottom:14px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure img{width:100%;display:block;cursor:zoom-in}
+figcaption{padding:10px 14px 12px;font-size:14px;color:var(--mute);line-height:1.45}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{padding:14px 26px;border-radius:99px;border:1px solid var(--ink);font-weight:600}
+.btn.main{background:var(--ink);color:#fff}
+.lb{display:none;position:fixed;inset:0;z-index:50;background:rgba(10,10,12,.92);align-items:center;justify-content:center;cursor:zoom-out}
+.lb.show{display:flex}
+.lb img{max-width:94vw;max-height:90vh;border-radius:12px}
+</style>
+</head>
+<body>
+<header><a href="index.html#about">&larr; Back</a><a href="index.html#contact">Contact me &rarr;</a></header>
+<main>
+<div class="kicker">Clifford &middot; Socorro, Surigao del Norte</div>
+<h1>My <em>Story</em></h1>
+
+<p class="lead">I'm a web developer and artist from Socorro, Surigao del Norte. I build websites and web apps that real people use, and I enjoy making something from nothing and watching it get used.</p>
+
+<h2>Why I work in construction</h2>
+<p>I finished Senior High School (Grade 12), but I had to stop before college because money was tight. It hurt to see my mother and father working so hard just to send me to school, and I couldn't accept that.</p>
+<p>So in 2026 I started working in construction, to buy the simple things I want and to help my family. It is heavy work. Some days I mix and carry concrete, other days I work on a roof. Some days I go home covered in mud from head to toe.</p>
+<div class="gallery">
+<figure><img src="image/story-foundation.jpg" alt="Before the pour: columns and footings" loading="lazy"><figcaption>Before the pour: columns and footings</figcaption></figure>
+<figure><img src="image/story-mixing.jpg" alt="Mixing cement by hand" loading="lazy"><figcaption>Mixing cement by hand</figcaption></figure>
+<figure><img src="image/story-bucket.jpg" alt="Carrying mortar to the crew on the scaffolding" loading="lazy"><figcaption>Carrying mortar to the crew on the scaffolding</figcaption></figure>
+<figure><img src="image/story-crew.jpg" alt="Passing buckets up the scaffold" loading="lazy"><figcaption>Passing buckets up the scaffold</figcaption></figure>
+<figure><img src="image/story-scaffold.jpg" alt="Scaffolding and formwork, one level at a time" loading="lazy"><figcaption>Scaffolding and formwork, one level at a time</figcaption></figure>
+<figure><img src="image/story-mud.jpg" alt="The end of a muddy day" loading="lazy"><figcaption>The end of a muddy day</figcaption></figure>
+<figure><img src="image/story-walls.jpg" alt="Walls up, with the steel roof frame on top" loading="lazy"><figcaption>Walls up, with the steel roof frame on top</figcaption></figure>
+<figure><img src="image/story-walls-2.jpg" alt="The same building at sunset" loading="lazy"><figcaption>The same building at sunset</figcaption></figure>
+<figure><img src="image/story-roof-frame.jpg" alt="Up on the roof frame" loading="lazy"><figcaption>Up on the roof frame</figcaption></figure>
+<figure><img src="image/story-roof-work.jpg" alt="Fastening the roof sheets" loading="lazy"><figcaption>Fastening the roof sheets</figcaption></figure>
+<figure><img src="image/story-roof-screws.jpg" alt="Screws and sealant, one by one" loading="lazy"><figcaption>Screws and sealant, one by one</figcaption></figure>
+<figure><img src="image/story-roof-selfie.jpg" alt="A short break on the red roof" loading="lazy"><figcaption>A short break on the red roof</figcaption></figure>
+</div>
+
+<h2>The laptop I bought with it</h2>
+<p>The laptop I use to build everything on this site was bought with the money I earned from this work. I told myself I would work in the mud every day if that's what it took to save enough for it. It was worth it.</p>
+
+<h2>Learning after work</h2>
+<p>I haven't stopped learning. Even after a day at the construction site, I go home, study something new and build projects. So far I've built MEFLUE, a social media app with real users, a money and goal tracker, and a website for my mother's banig business, using HTML, CSS, JavaScript and Firebase.</p>
+<div class="gallery">
+<figure><img src="image/story-laptop-1.jpg" alt="Starting a new page after work" loading="lazy"><figcaption>Starting a new page after work</figcaption></figure>
+<figure><img src="image/story-laptop-2.jpg" alt="Building a practice website" loading="lazy"><figcaption>Building a practice website</figcaption></figure>
+<figure><img src="image/story-laptop-3.jpg" alt="Coding at night" loading="lazy"><figcaption>Coding at night</figcaption></figure>
+</div>
+
+<h2>The drawing part</h2>
+<p>I also know how to draw. When I'm not coding, I draw portraits with a ballpen. I like the whole loop: talking to the person who needs something, designing it, building it and seeing it go live.</p>
+
+<h2>What's next</h2>
+<p>I still want to go to college. Maybe that's for later. For now, I'm still learning, and I'm looking for a chance to prove what I can do.</p>
+
+<div class="buttons">
+<a class="btn main" href="index.html#contact">Work with me</a>
+<a class="btn" href="index.html#portfolio">See my projects</a>
+</div>
+</main>
+
+<div class="lb" id="lb"><img id="lbImg" alt=""></div>
+<script>
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
+document.querySelectorAll('figure img').forEach(i=>i.addEventListener('click',()=>{lbImg.src=i.src;lbImg.alt=i.alt;lb.classList.add('show')}));
+lb.addEventListener('click',()=>lb.classList.remove('show'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('show')});
+</script>
+</body>
+</html>
